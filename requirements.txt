@@ -1,0 +1,27 @@
+# ============================================================
+# Coffee Bean Roast Classifier - Dependências
+# ============================================================
+# Instalar com: pip install -r requirements.txt
+# Recomendado: usar ambiente virtual (venv ou conda)
+# ============================================================
+
+# --- Deep Learning ---
+tensorflow>=2.13.0
+keras>=3.0.0
+
+# --- Processamento de Imagem ---
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# --- Dados e Métricas ---
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# --- Interface Web ---
+gradio>=4.0.0
+
+# --- Utilitários ---
+tqdm>=4.65.0
